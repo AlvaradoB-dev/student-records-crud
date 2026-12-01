@@ -69,4 +69,6 @@ student-records-crud/
 
 ## Team motto
 
-Shared code, Shared success
+- Many minds, one repository. Connected by Git, united by goals.
+- Shared code, Shared success
+- First, solve the problem. Then, write the code.
