@@ -66,3 +66,7 @@ student-records-crud/
 └── css/
     └── style.css       (Member 5)
 ```
+
+## Team motto
+
+Many minds, one repository. Connected by Git, united by goals.
