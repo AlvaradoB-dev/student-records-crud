@@ -69,4 +69,5 @@ student-records-crud/
 
 ## Team motto
 
-Many minds, one repository. Connected by Git, united by goals.
+- Many minds, one repository. Connected by Git, united by goals.
+- No direct pushes to main, no regrets.
