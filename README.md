@@ -69,4 +69,4 @@ student-records-crud/
 
 ## Team motto
 
-TBD
+Many minds, one repository. Connected by Git, united by goals.
