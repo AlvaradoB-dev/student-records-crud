@@ -55,3 +55,7 @@ async function renderTable(search = document.querySelector("#search").value) {
 }
 
 renderTable(); // load on page open
+
+document.querySelector("#search").addEventListener("input", (event) => {
+  renderTable(event.target.value);
+});
