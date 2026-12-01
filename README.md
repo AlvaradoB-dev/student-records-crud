@@ -73,3 +73,4 @@ student-records-crud/
 - Shared code, Shared success
 - First, solve the problem. Then, write the code.
 - No direct pushes to main, no regrets.
+- Technology with purpose.
