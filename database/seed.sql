@@ -1,0 +1,2 @@
+-- Member 1: seed data for testing (Part 3)
+-- TODO: add 5 sample INSERT rows
