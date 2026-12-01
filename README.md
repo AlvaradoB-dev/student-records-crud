@@ -66,3 +66,7 @@ student-records-crud/
 └── css/
     └── style.css       (Member 5)
 ```
+
+## Team motto
+
+TBD
