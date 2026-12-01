@@ -7,11 +7,11 @@ Git & GitHub collaboration laboratory activity.
 
 | Member | Role | Feature | Branch |
 |---|---|---|---|
-| (add teammates) | Team Leader / Repo Maintainer | Setup, database, docs | feature/setup-docs |
-| (name) | Full-stack developer | Create | feature/create |
-| (name) | Full-stack developer | Read | feature/read |
-| (name) | Full-stack developer | Update | feature/update |
-| (name) | Full-stack developer / UI | Delete + styling | feature/delete |
+| Alvarado, Benjamin III Gallardo | Team Leader / Repo Maintainer | Setup, database, docs | feature/setup-docs |
+| Agase, Chyna Escultura | Full-stack developer | Create: add a student | feature/create |
+| Adona, Hartley Orcine | Full-stack developer | Read: list + search | feature/read |
+| Alcaria, Lady Gabrielle Robles | Full-stack developer | Update: edit a student | feature/update |
+| Abiad, Loriel Casaol | Full-stack developer / UI | Delete + styling | feature/delete |
 
 ## Setup (Docker)
 
